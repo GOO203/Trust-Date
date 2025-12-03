@@ -1,0 +1,9 @@
+{
+  "name": "TrustDate - Safe & Free",
+  "description": "A completely free, safety-first dating app with verified profiles, mutual matching, and AI-driven safety features.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
